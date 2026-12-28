@@ -9619,26 +9619,6 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta-1345-1267-1823-2793.sbs",
-    "vinted.pl-oferta-1345-1267-1823-2793.sbs",
-    "www.pl-oferta-1345-1267-1823-2793.sbs",
-    "www.vinted.pl-oferta-1345-1267-1823-2793.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
-    "pl-oferta-1345-1803-1823-2793.sbs",
-    "vinted.pl-oferta-1345-1803-1823-2793.sbs",
-    "www.pl-oferta-1345-1803-1823-2793.sbs",
-    "www.vinted.pl-oferta-1345-1803-1823-2793.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
     "vinted.pl-oferta-3283-8415-3821.sbs",
     "www.vinted.pl-oferta-3283-8415-3821.sbs"
    ]
@@ -9955,16 +9935,6 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta271231.sbs",
-    "vinted.pl-oferta271231.sbs",
-    "www.pl-oferta271231.sbs",
-    "www.vinted.pl-oferta271231.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
     "pl-oferta275110.sbs",
     "vinted.pl-oferta275110.sbs",
     "www.pl-oferta275110.sbs",
@@ -10007,14 +9977,6 @@
     "vinted.pl-oferta37623.sbs",
     "www.pl-oferta37623.sbs",
     "www.vinted.pl-oferta37623.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
-    "pl-oferta38025.cfd",
-    "www.pl-oferta38025.cfd"
    ]
   },
   {
@@ -10241,16 +10203,6 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta756121.sbs",
-    "vinted.pl-oferta756121.sbs",
-    "www.pl-oferta756121.sbs",
-    "www.vinted.pl-oferta756121.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
     "pl-oferta758395.sbs",
     "vinted.pl-oferta758395.sbs",
     "www.pl-oferta758395.sbs",
@@ -10273,16 +10225,6 @@
    "remote-domains": [
     "vinted.pl-oferta802389426.sbs",
     "www.vinted.pl-oferta802389426.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
-    "pl-oferta812022.sbs",
-    "vinted.pl-oferta812022.sbs",
-    "www.pl-oferta812022.sbs",
-    "www.vinted.pl-oferta812022.sbs"
    ]
   },
   {
@@ -10325,16 +10267,6 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta823102.sbs",
-    "vinted.pl-oferta823102.sbs",
-    "www.pl-oferta823102.sbs",
-    "www.vinted.pl-oferta823102.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
     "pl-oferta829122.sbs",
     "vinted.pl-oferta829122.sbs",
     "www.pl-oferta829122.sbs",
@@ -10349,14 +10281,6 @@
     "vinted.pl-oferta84127.sbs",
     "www.pl-oferta84127.sbs",
     "www.vinted.pl-oferta84127.sbs"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
-    "pl-oferta842165.cfd",
-    "www.pl-oferta842165.cfd"
    ]
   },
   {
@@ -10457,14 +10381,6 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "vinted.pl-oferta90230982390.cfd",
-    "www.vinted.pl-oferta90230982390.cfd"
-   ]
-  },
-  {
-   "action": "deny",
-   "process": "any",
-   "remote-domains": [
     "pl-oferta91063360.icu",
     "www.pl-oferta91063360.icu"
    ]
@@ -10537,18 +10453,16 @@
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta954645.shop",
-    "vinted.pl-oferta954645.shop",
-    "www.pl-oferta954645.shop",
-    "www.vinted.pl-oferta954645.shop"
+    "pl-oferta98186035.icu",
+    "www.pl-oferta98186035.icu"
    ]
   },
   {
    "action": "deny",
    "process": "any",
    "remote-domains": [
-    "pl-oferta98186035.icu",
-    "www.pl-oferta98186035.icu"
+    "pl-ogloszenia247.icu",
+    "www.pl-ogloszenia247.icu"
    ]
   },
   {
