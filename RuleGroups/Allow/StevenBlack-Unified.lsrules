@@ -7309,6 +7309,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "abouthealthing.com",
+    "www.abouthealthing.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "abouthomesdecorating.com",
     "www.abouthomesdecorating.com"
    ]
@@ -18650,6 +18658,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "airuppolska-pl.com",
+    "www.airuppolska-pl.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "aa-metrics.airwait.jp"
    ]
   },
@@ -18884,6 +18900,14 @@
    "remote-domains": [
     "aizdiharai.sbs",
     "www.aizdiharai.sbs"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "aizzadomes.casa",
+    "www.aizzadomes.casa"
    ]
   },
   {
@@ -19253,6 +19277,14 @@
    "remote-domains": [
     "akmaneio.shop",
     "www.akmaneio.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "akmaneio-ai.net",
+    "www.akmaneio-ai.net"
    ]
   },
   {
@@ -19808,14 +19840,6 @@
    "remote-domains": [
     "alborteniazgo-es.com",
     "www.alborteniazgo-es.com"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
-    "albuhairinternational.com",
-    "www.albuhairinternational.com"
    ]
   },
   {
@@ -22515,6 +22539,7 @@
     "amzn-s-imervfjbs.s3.eu-north-1.amazonaws.com",
     "amzn-s-jlrgudvijf.s3.eu-north-1.amazonaws.com",
     "amzn-s-krfmkbvdsf.s3.eu-north-1.amazonaws.com",
+    "amzn-s-mrhvdusdfe.s3.eu-north-1.amazonaws.com",
     "axvznuamykgj4e.s3.us-east-1.amazonaws.com",
     "dhth405byn7i.s3.us-east-2.amazonaws.com",
     "j665k8hu3ob6tvy.s3.us-east-2.amazonaws.com",
@@ -22522,6 +22547,7 @@
     "mq1hcblb3k.s3.us-east-1.amazonaws.com",
     "p8owdb0cubr6.s3.us-east-2.amazonaws.com",
     "qd26qurzoh1g.s3.us-east-1.amazonaws.com",
+    "tangentaquifersatellite.s3.ap-south-1.amazonaws.com",
     "www.aamzn-amerburvs.s3.ap-southeast-2.amazonaws.com",
     "www.aamzn-cfiboifnsdf.s3.ap-southeast-2.amazonaws.com",
     "www.aamzn-lmrvubrjd.s3.ap-southeast-2.amazonaws.com",
@@ -22542,6 +22568,7 @@
     "www.amzn-s-imervfjbs.s3.eu-north-1.amazonaws.com",
     "www.amzn-s-jlrgudvijf.s3.eu-north-1.amazonaws.com",
     "www.amzn-s-krfmkbvdsf.s3.eu-north-1.amazonaws.com",
+    "www.amzn-s-mrhvdusdfe.s3.eu-north-1.amazonaws.com",
     "www.axvznuamykgj4e.s3.us-east-1.amazonaws.com",
     "www.dhth405byn7i.s3.us-east-2.amazonaws.com",
     "www.j665k8hu3ob6tvy.s3.us-east-2.amazonaws.com",
@@ -22549,6 +22576,7 @@
     "www.mq1hcblb3k.s3.us-east-1.amazonaws.com",
     "www.p8owdb0cubr6.s3.us-east-2.amazonaws.com",
     "www.qd26qurzoh1g.s3.us-east-1.amazonaws.com",
+    "www.tangentaquifersatellite.s3.ap-south-1.amazonaws.com",
     "alexa-sitestats.s3.amazonaws.com",
     "static-shareaholic.s3.amazonaws.com",
     "matchbin-assets.s3.amazonaws.com",
@@ -25323,7 +25351,9 @@
    "process": "any",
    "remote-domains": [
     "apexprotocol-ai.com",
-    "www.apexprotocol-ai.com"
+    "apexprotocol-ai.net",
+    "www.apexprotocol-ai.com",
+    "www.apexprotocol-ai.net"
    ]
   },
   {
@@ -28286,6 +28316,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "aselsanplatformu.org",
+    "www.aselsanplatformu.org"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "aselsanyatirimprogrami.click",
     "www.aselsanyatirimprogrami.click"
    ]
@@ -28867,6 +28905,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "assunbrowd.casa",
+    "www.assunbrowd.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "metrics.assurances-bnc.ca"
    ]
   },
@@ -28932,6 +28978,14 @@
    "remote-domains": [
     "asterplaud.casa",
     "www.asterplaud.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "astigammir.casa",
+    "www.astigammir.casa"
    ]
   },
   {
@@ -29836,6 +29890,14 @@
    "remote-domains": [
     "auchldispo.casa",
     "www.auchldispo.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "aucsentals.com",
+    "www.aucsentals.com"
    ]
   },
   {
@@ -31397,6 +31459,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "aurum-capital.org",
+    "www.aurum-capital.org"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "aurumcapital-ai.com",
     "www.aurumcapital-ai.com"
    ]
@@ -31909,6 +31979,14 @@
    "remote-domains": [
     "autoresdecomic.com",
     "www.autoresdecomic.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "autosborra.casa",
+    "www.autosborra.casa"
    ]
   },
   {
@@ -34152,6 +34230,14 @@
    "process": "any",
    "remote-domains": [
     "www.badassjv.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "badatmaram.casa",
+    "www.badatmaram.casa"
    ]
   },
   {
@@ -37190,6 +37276,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "benefalder.casa",
+    "www.benefalder.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "beneficmapance.click",
     "www.beneficmapance.click"
    ]
@@ -37504,6 +37598,14 @@
    "process": "any",
    "remote-domains": [
     "besacon.fr"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "besalouleve.autos",
+    "www.besalouleve.autos"
    ]
   },
   {
@@ -39400,6 +39502,14 @@
    "process": "any",
    "remote-domains": [
     "bioware.fr"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "bipenschoo.casa",
+    "www.bipenschoo.casa"
    ]
   },
   {
@@ -44214,6 +44324,14 @@
    "process": "any",
    "remote-domains": [
     "bosmafamily.nl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "bosoniyjego.autos",
+    "www.bosoniyjego.autos"
    ]
   },
   {
@@ -51665,6 +51783,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "capyluitysa.autos",
+    "www.capyluitysa.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "metrics.car.com"
    ]
   },
@@ -53347,8 +53473,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "chbokow.dilkop.cc.cd",
+    "jnbva.dilkop.cc.cd",
+    "manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd",
     "managewebapapnsdgy9o2sdg.webapaphsdg89y39osdhg3.cc.cd",
     "managewebappansdg90u3sdg.webappansd90gyulksdg.cc.cd",
+    "www.chbokow.dilkop.cc.cd",
+    "www.jnbva.dilkop.cc.cd",
+    "www.manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd",
     "www.managewebapapnsdgy9o2sdg.webapaphsdg89y39osdhg3.cc.cd",
     "www.managewebappansdg90u3sdg.webappansd90gyulksdg.cc.cd"
    ]
@@ -53786,6 +53918,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "cdtgr.shop",
+    "www.cdtgr.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ads.cdvn.vip"
    ]
   },
@@ -53986,6 +54126,14 @@
    "remote-domains": [
     "cejupame.top",
     "www.cejupame.top"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "cekityysedu.autos",
+    "www.cekityysedu.autos"
    ]
   },
   {
@@ -54503,6 +54651,28 @@
    "remote-domains": [
     "centrum-zamowien.pl",
     "www.centrum-zamowien.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "centrum24.cc",
+    "erste.centrum24.cc",
+    "www.centrum24.cc",
+    "www.erste.centrum24.cc"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "centrum24-pl.cc",
+    "erste.centrum24-pl.cc",
+    "login.centrum24-pl.cc",
+    "www.centrum24-pl.cc",
+    "www.erste.centrum24-pl.cc",
+    "www.login.centrum24-pl.cc"
    ]
   },
   {
@@ -61118,6 +61288,7 @@
     "auroracapital.co.ke",
     "avendroka.co.uk",
     "axosbankcu.co.com",
+    "axosbankfcu.co.com",
     "barkhapragatia.co.uk",
     "benlandscaping.co.uk",
     "bestshop.co.in",
@@ -61154,6 +61325,7 @@
     "legacy-bitfundex.co.uk",
     "lucernaedgegpt.co.uk",
     "matrixtradeai.co.uk",
+    "meritundor.co.ke",
     "mernodentoatm.co.uk",
     "mesurapujanuria.co.uk",
     "minting.co.zw",
@@ -61166,6 +61338,7 @@
     "my-tradex.co.uk",
     "noblethrivanture.co.uk",
     "nswealithpro.co.uk",
+    "oakshiretrustai.co.uk",
     "orangeblaze.co.za",
     "play-zone.co.kr",
     "pledgary.co.uk",
@@ -61179,6 +61352,7 @@
     "silverhunt.co.uk",
     "smart-pocket.co.uk",
     "square-space-ssl.kilwalolo.co.uk",
+    "square-ssl-space.olilodik.co.uk",
     "stakemonry.co.uk",
     "structures-made-easy.co.uk",
     "switkapitel.co.uk",
@@ -61198,6 +61372,7 @@
     "www.auroracapital.co.ke",
     "www.avendroka.co.uk",
     "www.axosbankcu.co.com",
+    "www.axosbankfcu.co.com",
     "www.barkhapragatia.co.uk",
     "www.benlandscaping.co.uk",
     "www.bestshop.co.in",
@@ -61234,6 +61409,7 @@
     "www.legacy-bitfundex.co.uk",
     "www.lucernaedgegpt.co.uk",
     "www.matrixtradeai.co.uk",
+    "www.meritundor.co.ke",
     "www.mernodentoatm.co.uk",
     "www.mesurapujanuria.co.uk",
     "www.minting.co.zw",
@@ -61246,6 +61422,7 @@
     "www.my-tradex.co.uk",
     "www.noblethrivanture.co.uk",
     "www.nswealithpro.co.uk",
+    "www.oakshiretrustai.co.uk",
     "www.orangeblaze.co.za",
     "www.play-zone.co.kr",
     "www.pledgary.co.uk",
@@ -61259,6 +61436,7 @@
     "www.silverhunt.co.uk",
     "www.smart-pocket.co.uk",
     "www.square-space-ssl.kilwalolo.co.uk",
+    "www.square-ssl-space.olilodik.co.uk",
     "www.stakemonry.co.uk",
     "www.structures-made-easy.co.uk",
     "www.switkapitel.co.uk",
@@ -61634,6 +61812,14 @@
    "remote-domains": [
     "coastfperch.shop",
     "www.coastfperch.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "coastnohok.shop",
+    "www.coastnohok.shop"
    ]
   },
   {
@@ -63022,6 +63208,7 @@
     "tequiero.com.co",
     "tlacrip-ai.com.mx",
     "tolverabrixan.com.mx",
+    "uniqlopolska.com.pl",
     "valuesmatter.com.au",
     "veltraxcorepro.com.mx",
     "waltdisneyplus.com.co",
@@ -63086,6 +63273,7 @@
     "www.tequiero.com.co",
     "www.tlacrip-ai.com.mx",
     "www.tolverabrixan.com.mx",
+    "www.uniqlopolska.com.pl",
     "www.valuesmatter.com.au",
     "www.veltraxcorepro.com.mx",
     "www.waltdisneyplus.com.co",
@@ -64430,6 +64618,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "confirm-order331521222.sbs",
+    "www.confirm-order331521222.sbs"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "confirm1509account4715.com"
    ]
   },
@@ -64880,6 +65076,14 @@
    "process": "any",
    "remote-domains": [
     "constintptr.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "constnonre.casa",
+    "www.constnonre.casa"
    ]
   },
   {
@@ -65987,8 +66191,10 @@
    "remote-domains": [
     "cordenaro.es",
     "cordenaro.it",
+    "cordenaro.org",
     "www.cordenaro.es",
-    "www.cordenaro.it"
+    "www.cordenaro.it",
+    "www.cordenaro.org"
    ]
   },
   {
@@ -68297,6 +68503,14 @@
     "www.crestsharemontary.biz",
     "www.crestsharemontary.net",
     "www.crestsharemontary.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "cresturime-ai.net",
+    "www.cresturime-ai.net"
    ]
   },
   {
@@ -70977,6 +71191,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "cydyt.shop",
+    "www.cydyt.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "cyfe.fr"
    ]
   },
@@ -71945,6 +72167,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "danghul.cfd",
+    "www.danghul.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "dangote-ai.com",
     "www.dangote-ai.com"
    ]
@@ -72473,6 +72703,14 @@
    "process": "any",
    "remote-domains": [
     "datapickles.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "datasarcti.casa",
+    "www.datasarcti.casa"
    ]
   },
   {
@@ -75463,6 +75701,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "dfyne.top",
+    "www.dfyne.top"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "dfynecous.shop",
     "www.dfynecous.shop"
    ]
@@ -77038,6 +77284,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "difydaexypu.autos",
+    "www.difydaexypu.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "digestiondrawer.com"
    ]
   },
@@ -77477,6 +77731,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "dimmerlamp.shop",
+    "www.dimmerlamp.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "cdn.dimml.io"
    ]
   },
@@ -77716,6 +77978,14 @@
    "process": "any",
    "remote-domains": [
     "www.diperformancetransmissions.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "dipuwiutepa.autos",
+    "www.dipuwiutepa.autos"
    ]
   },
   {
@@ -84148,6 +84418,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "duskcorger.shop",
+    "www.duskcorger.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "duskpgerch.shop",
     "www.duskpgerch.shop"
    ]
@@ -84180,6 +84458,14 @@
    "process": "any",
    "remote-domains": [
     "dustyhammer.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "dusunyyvute.autos",
+    "www.dusunyyvute.autos"
    ]
   },
   {
@@ -84449,6 +84735,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "dyjedyifuwu.autos",
+    "www.dyjedyifuwu.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "dylanwong.com"
    ]
   },
@@ -84705,6 +84999,14 @@
    "process": "any",
    "remote-domains": [
     "dysoool.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "dywukeonehe.autos",
+    "www.dywukeonehe.autos"
    ]
   },
   {
@@ -87064,6 +87366,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "egghedenom.casa",
+    "www.egghedenom.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pop.egi.biz"
    ]
   },
@@ -87770,6 +88080,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "elektorio.com",
+    "www.elektorio.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "elektro24h.pl",
     "www.elektro24h.pl"
    ]
@@ -88228,6 +88546,14 @@
    "remote-domains": [
     "elmnestafrtnd.shop",
     "www.elmnestafrtnd.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "elmpserch.shop",
+    "www.elmpserch.shop"
    ]
   },
   {
@@ -89498,6 +89824,14 @@
     "www.epargiance.digital",
     "www.epargiance.online",
     "www.epargiance.site"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "epargne.click",
+    "www.epargne.click"
    ]
   },
   {
@@ -91023,6 +91357,13 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pl.escort.club"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "escplus.fr"
    ]
   },
@@ -91329,6 +91670,14 @@
    "process": "any",
    "remote-domains": [
     "wa.essent.nl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "essentials-polska.pl",
+    "www.essentials-polska.pl"
    ]
   },
   {
@@ -91919,7 +92268,6 @@
     "115452.eu.cc",
     "165482.eu.cc",
     "166572.eu.cc",
-    "260090.eu.cc",
     "261919.eu.cc",
     "270369.eu.cc",
     "298252.eu.cc",
@@ -91927,14 +92275,12 @@
     "353714.eu.cc",
     "427776.eu.cc",
     "430795.eu.cc",
-    "526754.eu.cc",
     "541298.eu.cc",
     "607630.eu.cc",
     "621683.eu.cc",
     "622668.eu.cc",
     "626515.eu.cc",
     "632156.eu.cc",
-    "640002.eu.cc",
     "649872.eu.cc",
     "654882.eu.cc",
     "671298.eu.cc",
@@ -92128,7 +92474,6 @@
     "dnlvisp.eu.cc",
     "dnlvisq.eu.cc",
     "dnlvisr.eu.cc",
-    "dnlvist.eu.cc",
     "dnlvisu.eu.cc",
     "dnlvisv.eu.cc",
     "dnlvisw.eu.cc",
@@ -92228,6 +92573,7 @@
     "jasndcxgg.eu.cc",
     "jasndcxkk.eu.cc",
     "jasndcxsx.eu.cc",
+    "jaspspace.eu.cc",
     "jrezvny.eu.cc",
     "jrhfe.eu.cc",
     "jrhfg.eu.cc",
@@ -92387,7 +92733,6 @@
     "www.115452.eu.cc",
     "www.165482.eu.cc",
     "www.166572.eu.cc",
-    "www.260090.eu.cc",
     "www.261919.eu.cc",
     "www.270369.eu.cc",
     "www.298252.eu.cc",
@@ -92395,14 +92740,12 @@
     "www.353714.eu.cc",
     "www.427776.eu.cc",
     "www.430795.eu.cc",
-    "www.526754.eu.cc",
     "www.541298.eu.cc",
     "www.607630.eu.cc",
     "www.621683.eu.cc",
     "www.622668.eu.cc",
     "www.626515.eu.cc",
     "www.632156.eu.cc",
-    "www.640002.eu.cc",
     "www.649872.eu.cc",
     "www.654882.eu.cc",
     "www.671298.eu.cc",
@@ -92596,7 +92939,6 @@
     "www.dnlvisp.eu.cc",
     "www.dnlvisq.eu.cc",
     "www.dnlvisr.eu.cc",
-    "www.dnlvist.eu.cc",
     "www.dnlvisu.eu.cc",
     "www.dnlvisv.eu.cc",
     "www.dnlvisw.eu.cc",
@@ -92696,6 +93038,7 @@
     "www.jasndcxgg.eu.cc",
     "www.jasndcxkk.eu.cc",
     "www.jasndcxsx.eu.cc",
+    "www.jaspspace.eu.cc",
     "www.jrezvny.eu.cc",
     "www.jrhfe.eu.cc",
     "www.jrhfg.eu.cc",
@@ -92940,6 +93283,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "eucartly.shop",
+    "www.eucartly.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "eudobro.cc",
     "www.eudobro.cc"
    ]
@@ -92949,6 +93300,14 @@
    "process": "any",
    "remote-domains": [
     "eulerian.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "eulmire.com",
+    "www.eulmire.com"
    ]
   },
   {
@@ -92975,6 +93334,14 @@
    "remote-domains": [
     "eunucniche.casa",
     "www.eunucniche.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "euolasad.shop",
+    "www.euolasad.shop"
    ]
   },
   {
@@ -94033,6 +94400,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "olx.ewqbob.shop",
+    "www.olx.ewqbob.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "olx-pl.ewqopn.shop",
     "www.olx-pl.ewqopn.shop"
    ]
@@ -94157,6 +94532,14 @@
    "process": "any",
    "remote-domains": [
     "exaf.jp"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "exaltpenta.casa",
+    "www.exaltpenta.casa"
    ]
   },
   {
@@ -96133,6 +96516,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "fardio.shop",
+    "www.fardio.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "faredione.digital",
     "www.faredione.digital"
    ]
@@ -96859,6 +97250,14 @@
    "process": "any",
    "remote-domains": [
     "fclb.fr"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "fcm-co.com",
+    "www.fcm-co.com"
    ]
   },
   {
@@ -100427,6 +100826,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "firi-ai.com",
+    "www.firi-ai.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "firme-mercaenzo.org",
     "www.firme-mercaenzo.org"
    ]
@@ -100642,6 +101049,14 @@
    "remote-domains": [
     "firstweb.pl",
     "www.firstweb.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "firulyumeti.autos",
+    "www.firulyumeti.autos"
    ]
   },
   {
@@ -101459,14 +101874,6 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
-    "flintwillowbasket.shop",
-    "www.flintwillowbasket.shop"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
     "ad.flipboard.com",
     "ue.flipboard.com"
    ]
@@ -101608,6 +102015,14 @@
    "remote-domains": [
     "floordirekthome.shop",
     "www.floordirekthome.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "floorplamp.shop",
+    "www.floorplamp.shop"
    ]
   },
   {
@@ -102405,6 +102820,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "foldingrack.shop",
+    "www.foldingrack.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "folicerin.pl",
     "www.folicerin.pl"
    ]
@@ -103139,6 +103562,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "fortaspiretalen.org",
+    "www.fortaspiretalen.org"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "forte-fondeza.app",
     "forte-fondeza.digital",
     "www.forte-fondeza.app",
@@ -103365,9 +103796,11 @@
     "fortunaistmo70.live",
     "fortunaistmo70.net",
     "fortunaistmo70.online",
+    "fortunaistmo70.org",
     "www.fortunaistmo70.live",
     "www.fortunaistmo70.net",
-    "www.fortunaistmo70.online"
+    "www.fortunaistmo70.online",
+    "www.fortunaistmo70.org"
    ]
   },
   {
@@ -107464,6 +107897,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "g4kins.com",
+    "www.g4kins.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "cdn.g5e.com",
     "ceg.g5e.com",
     "collecting-consent.g5e.com",
@@ -109324,6 +109765,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "gelaleexuvi.autos",
+    "www.gelaleexuvi.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "geld-ryvox-tech.digital",
     "www.geld-ryvox-tech.digital"
    ]
@@ -109729,6 +110178,14 @@
    "remote-domains": [
     "geognsilur.casa",
     "www.geognsilur.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "geografiaconlospies.com",
+    "www.geografiaconlospies.com"
    ]
   },
   {
@@ -111204,6 +111661,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "giqisyydicy.autos",
+    "www.giqisyydicy.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "msnsearch.srv.girafa.com"
    ]
   },
@@ -111940,6 +112405,14 @@
    "remote-domains": [
     "gloraxaurven.shop",
     "www.gloraxaurven.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "gloriasser.casa",
+    "www.gloriasser.casa"
    ]
   },
   {
@@ -116747,6 +117220,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "p.haderjoaikepeolri.com",
+    "www.p.haderjoaikepeolri.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "hadolint.com"
    ]
   },
@@ -117450,6 +117931,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "harborvale.net",
+    "www.harborvale.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www.hardlyterrible.bond"
    ]
   },
@@ -117717,6 +118206,14 @@
    "process": "any",
    "remote-domains": [
     "static.hatid.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "hatment.shop",
+    "www.hatment.shop"
    ]
   },
   {
@@ -119822,6 +120319,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "hilygyuhewi.autos",
+    "www.hilygyuhewi.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "js.himediads.com",
     "himediads.com"
    ]
@@ -121233,7 +121738,9 @@
    "process": "any",
    "remote-domains": [
     "banjoaiakaike.holiagapeoleikdikei.com",
-    "www.banjoaiakaike.holiagapeoleikdikei.com"
+    "elsvalida.holiagapeoleikdikei.com",
+    "www.banjoaiakaike.holiagapeoleikdikei.com",
+    "www.elsvalida.holiagapeoleikdikei.com"
    ]
   },
   {
@@ -121652,6 +122159,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "honeytfable.shop",
+    "www.honeytfable.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "honorableland.com"
    ]
   },
@@ -121819,6 +122334,14 @@
    "remote-domains": [
     "horizontacapitaltech.com",
     "www.horizontacapitaltech.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "horizonte-digital.org",
+    "www.horizonte-digital.org"
    ]
   },
   {
@@ -123338,6 +123861,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "humdupott.casa",
+    "www.humdupott.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "humorpool.com",
     "www.humorpool.com"
    ]
@@ -123487,6 +124018,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "husazaerahy.autos",
+    "www.husazaerahy.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "huskhusk.shop",
     "www.huskhusk.shop"
    ]
@@ -123595,6 +124134,14 @@
    "process": "any",
    "remote-domains": [
     "stats.huuuge.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "huxanaanipo.autos",
+    "www.huxanaanipo.autos"
    ]
   },
   {
@@ -125909,6 +126456,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "igielka-atelier.pl",
+    "www.igielka-atelier.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "igienpatho.casa",
     "www.igienpatho.casa"
    ]
@@ -126943,6 +127498,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "immediateai.net",
+    "www.immediateai.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "immediateakpro.shop",
     "www.immediateakpro.shop"
    ]
@@ -127394,6 +127957,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "impazlalle.casa",
+    "www.impazlalle.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "impchkdsp.com"
    ]
   },
@@ -127763,6 +128334,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "inbodswor.casa",
+    "www.inbodswor.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "inbox-messages.net"
    ]
   },
@@ -127928,6 +128507,14 @@
    "remote-domains": [
     "incheck7492.com",
     "www.incheck7492.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "incigrimpe.casa",
+    "www.incigrimpe.casa"
    ]
   },
   {
@@ -128561,6 +129148,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "inf9273298-fktdsplus.pl",
+    "www.inf9273298-fktdsplus.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "inferbenef.casa",
     "www.inferbenef.casa"
    ]
@@ -128569,7 +129164,23 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "inffkt9273sxcwqa.cyou",
+    "www.inffkt9273sxcwqa.cyou"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ads.infi.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "infiapeori.casa",
+    "www.infiapeori.casa"
    ]
   },
   {
@@ -128649,6 +129260,14 @@
    "remote-domains": [
     "infinsfini.casa",
     "www.infinsfini.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "infk20372a.cyou",
+    "www.infk20372a.cyou"
    ]
   },
   {
@@ -129034,6 +129653,14 @@
    "remote-domains": [
     "ingobintoz.casa",
     "www.ingobintoz.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ingoldisaf.casa",
+    "www.ingoldisaf.casa"
    ]
   },
   {
@@ -129911,6 +130538,14 @@
    "remote-domains": [
     "instant907-brllis.com",
     "www.instant907-brllis.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "instantai-app.com",
+    "www.instantai-app.com"
    ]
   },
   {
@@ -131611,6 +132246,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "invagdivid.casa",
+    "www.invagdivid.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "invairepla.casa",
     "www.invairepla.casa"
    ]
@@ -132206,6 +132849,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "faucatpay.io.in",
+    "www.faucatpay.io.in"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "io29801-02.click",
     "www.io29801-02.click"
    ]
@@ -132279,6 +132930,14 @@
    "remote-domains": [
     "iomtvzr.bond",
     "www.iomtvzr.bond"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ionera.shop",
+    "www.ionera.shop"
    ]
   },
   {
@@ -134024,6 +134683,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "ivlask.shop",
+    "www.ivlask.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ivoirmixdj.fr"
    ]
   },
@@ -134599,6 +135266,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "jadrix.shop",
+    "www.jadrix.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "jads.co"
    ]
   },
@@ -134652,6 +135327,14 @@
    "remote-domains": [
     "jaiwoaprai.space",
     "www.jaiwoaprai.space"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "jajejuuzova.autos",
+    "www.jajejuuzova.autos"
    ]
   },
   {
@@ -135074,14 +135757,6 @@
    "remote-domains": [
     "jasperwillowshelf.shop",
     "www.jasperwillowshelf.shop"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
-    "jasperwillowstore.shop",
-    "www.jasperwillowstore.shop"
    ]
   },
   {
@@ -136451,6 +137126,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "jorvado.shop",
+    "www.jorvado.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "jorvexil.live",
     "jorvexil.org",
     "www.jorvexil.live",
@@ -136889,6 +137572,14 @@
    "remote-domains": [
     "julalova.com",
     "www.julalova.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "julaqainyzo.autos",
+    "www.julaqainyzo.autos"
    ]
   },
   {
@@ -137488,6 +138179,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "jydywuapegi.autos",
+    "www.jydywuapegi.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "jyfadwv.com",
     "www.jyfadwv.com"
    ]
@@ -137506,6 +138205,14 @@
    "remote-domains": [
     "jynqqpbkvqsac.shop",
     "www.jynqqpbkvqsac.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "jysk-2027sale.top",
+    "www.jysk-2027sale.top"
    ]
   },
   {
@@ -138008,6 +138715,14 @@
     "kaldrexion.live",
     "www.kaldrexion.digital",
     "www.kaldrexion.live"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "kalemecomst.casa",
+    "www.kalemecomst.casa"
    ]
   },
   {
@@ -138583,6 +139298,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "kartohavmundirah.shop",
+    "www.kartohavmundirah.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "karunavelivo.top",
     "www.karunavelivo.top"
    ]
@@ -138936,6 +139659,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "webappmanagers.kbit-tech.es",
+    "www.webappmanagers.kbit-tech.es"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "kbujdykl.shop",
     "www.kbujdykl.shop"
    ]
@@ -139208,6 +139939,14 @@
    "remote-domains": [
     "kefalidraxa.pro",
     "www.kefalidraxa.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "kehapeocuzu.autos",
+    "www.kehapeocuzu.autos"
    ]
   },
   {
@@ -140349,14 +141088,6 @@
    "process": "any",
    "remote-domains": [
     "www.kinderstampo.com"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
-    "kindlebarrowcorner.shop",
-    "www.kindlebarrowcorner.shop"
    ]
   },
   {
@@ -141562,6 +142293,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "koceliprojesi.click",
+    "www.koceliprojesi.click"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "kocfinanc.pro",
     "www.kocfinanc.pro"
    ]
@@ -141636,6 +142375,14 @@
    "remote-domains": [
     "kodpremium.pl",
     "www.kodpremium.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "koduheizuxe.autos",
+    "www.koduheizuxe.autos"
    ]
   },
   {
@@ -142007,6 +142754,14 @@
    "remote-domains": [
     "kontozazerowpkobp.biz",
     "www.kontozazerowpkobp.biz"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "kontrolastosowin.club",
+    "www.kontrolastosowin.club"
    ]
   },
   {
@@ -143181,6 +143936,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "kunyjeibumu.autos",
+    "www.kunyjeibumu.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "olx.kup-konto.cyou",
     "www.olx.kup-konto.cyou"
    ]
@@ -143498,6 +144261,14 @@
    "process": "any",
    "remote-domains": [
     "kvsadman.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "kvuldranelu.digital",
+    "www.kvuldranelu.digital"
    ]
   },
   {
@@ -143955,6 +144726,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "lacrisopra.casa",
+    "www.lacrisopra.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "lactell.fr"
    ]
   },
@@ -144041,6 +144820,14 @@
    "process": "any",
    "remote-domains": [
     "ladsup.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ladybuga.com",
+    "www.ladybuga.com"
    ]
   },
   {
@@ -146470,6 +147257,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "leatherottoman.shop",
+    "www.leatherottoman.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "leavehomego.com"
    ]
   },
@@ -147379,6 +148174,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "lenthgappe.casa",
+    "www.lenthgappe.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "tracking.lenzmx.com",
     "next.lenzmx.com"
    ]
@@ -147995,6 +148798,14 @@
     "leztruvinopinions.pro",
     "www.leztruvinopinions.com",
     "www.leztruvinopinions.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "leztruvinresena.shop",
+    "www.leztruvinresena.shop"
    ]
   },
   {
@@ -148864,6 +149675,14 @@
    "process": "any",
    "remote-domains": [
     "likekopi.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "likelspand.casa",
+    "www.likelspand.casa"
    ]
   },
   {
@@ -150665,6 +151484,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "livipstore2026.shop",
+    "www.livipstore2026.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "livre-capitencia-pt.online",
     "www.livre-capitencia-pt.online"
    ]
@@ -150704,6 +151531,14 @@
    "remote-domains": [
     "liwiecznak.top",
     "www.liwiecznak.top"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "lixaro.shop",
+    "www.lixaro.shop"
    ]
   },
   {
@@ -151506,6 +152341,16 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "centrum24.logowanie.website",
+    "centrum24.logowanie.work",
+    "www.centrum24.logowanie.website",
+    "www.centrum24.logowanie.work"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "logowanie-epuap-gov-com.com",
     "www.logowanie-epuap-gov-com.com"
    ]
@@ -152126,6 +152971,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "lorethvia.shop",
+    "www.lorethvia.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "lorevique-chanterelle-apps.com",
     "www.lorevique-chanterelle-apps.com"
    ]
@@ -152194,6 +153047,14 @@
    "remote-domains": [
     "lornextrade.click",
     "www.lornextrade.click"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "lornumerique.click",
+    "www.lornumerique.click"
    ]
   },
   {
@@ -153460,6 +154321,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "luk-pell.com",
+    "www.luk-pell.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "lukaszpaz.cfd",
     "www.lukaszpaz.cfd"
    ]
@@ -154055,6 +154924,14 @@
    "remote-domains": [
     "lupinvinco.casa",
     "www.lupinvinco.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "lupytyapupo.autos",
+    "www.lupytyapupo.autos"
    ]
   },
   {
@@ -158743,6 +159620,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "mecacayjyte.autos",
+    "www.mecacayjyte.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "banners.meccahoo.com"
    ]
   },
@@ -160979,6 +161864,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "messtsafeg.casa",
+    "www.messtsafeg.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "mesura-pujanuria.online",
     "mesura-pujanuria.org",
     "www.mesura-pujanuria.online",
@@ -161996,10 +162889,22 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "miendziallor.com",
+    "www.miendziallor.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "miendzialor.club",
+    "miendzialor.online",
     "miendzialor.org",
+    "miendzialor.site",
     "www.miendzialor.club",
-    "www.miendzialor.org"
+    "www.miendzialor.online",
+    "www.miendzialor.org",
+    "www.miendzialor.site"
    ]
   },
   {
@@ -163200,6 +164105,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "misuqyewefe.autos",
+    "www.misuqyewefe.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "mita-atsuko.com",
     "www.mita-atsuko.com"
    ]
@@ -163210,6 +164123,14 @@
    "remote-domains": [
     "mitinipl.com",
     "www.mitinipl.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "mitisuegado.autos",
+    "www.mitisuegado.autos"
    ]
   },
   {
@@ -164593,6 +165514,15 @@
    "process": "any",
    "remote-domains": [
     "go.mobytrks.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "gov.mobywatel.net",
+    "pl.mobywatel.net",
+    "www.gov.mobywatel.net"
    ]
   },
   {
@@ -169245,6 +170175,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "mylihiaqisy.autos",
+    "www.mylihiaqisy.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "mylivejasmin.org",
     "www.mylivejasmin.org"
    ]
@@ -172546,6 +173484,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "neregconst.casa",
+    "www.neregconst.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "nerodavolasicilia.it",
     "www.nerodavolasicilia.it"
    ]
@@ -172642,6 +173588,14 @@
    "process": "any",
    "remote-domains": [
     "tracking.nesox.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "nestbayhome.com",
+    "www.nestbayhome.com"
    ]
   },
   {
@@ -175006,6 +175960,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "nezertronixpro-de.com",
+    "www.nezertronixpro-de.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "nezertronixpro-mx.cfd",
     "www.nezertronixpro-mx.cfd"
    ]
@@ -175346,6 +176308,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "nicoddialo.casa",
+    "www.nicoddialo.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "nicolosi.pl",
     "www.nicolosi.pl"
    ]
@@ -175652,6 +176622,14 @@
    "remote-domains": [
     "ninedsf.bar",
     "www.ninedsf.bar"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ninetazzop.casa",
+    "www.ninetazzop.casa"
    ]
   },
   {
@@ -176630,6 +177608,14 @@
    "process": "any",
    "remote-domains": [
     "eddy.noneto.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "nonprincar.casa",
+    "www.nonprincar.casa"
    ]
   },
   {
@@ -177654,6 +178640,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "novafit-ai.com",
+    "www.novafit-ai.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "novaforg.shop",
     "www.novaforg.shop"
    ]
@@ -178413,6 +179407,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "nqyjm.com",
+    "www.nqyjm.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "nr-2393579344473294558.sbs",
     "www.nr-2393579344473294558.sbs"
    ]
@@ -178542,6 +179544,14 @@
    "remote-domains": [
     "b.ns1p.net",
     "ns1p.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "nsalai.com",
+    "www.nsalai.com"
    ]
   },
   {
@@ -178859,6 +179869,14 @@
     "survey.nuggad.net",
     "yahoo.nuggad.net",
     "asv.nuggad.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "nuifatolnycejet.online",
+    "www.nuifatolnycejet.online"
    ]
   },
   {
@@ -179495,6 +180513,14 @@
    "process": "any",
    "remote-domains": [
     "ads.nyx.cz"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "nyxadeomili.autos",
+    "www.nyxadeomili.autos"
    ]
   },
   {
@@ -183392,7 +184418,9 @@
    "process": "any",
    "remote-domains": [
     "centrum24.on-account.online",
-    "www.centrum24.on-account.online"
+    "centrum24.on-account.solutions",
+    "www.centrum24.on-account.online",
+    "www.centrum24.on-account.solutions"
    ]
   },
   {
@@ -184396,6 +185424,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "onmydisney.com",
+    "www.onmydisney.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "onmypc.net"
    ]
   },
@@ -185103,6 +186139,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "opinagangp.casa",
+    "www.opinagangp.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "invitation.opinionbar.com"
    ]
   },
@@ -185752,14 +186796,6 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
-    "oralarga.com",
-    "www.oralarga.com"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
     "oralse.cx",
     "www.oralse.cx",
     "oralse.ca",
@@ -186144,6 +187180,14 @@
    "remote-domains": [
     "orelyth.digital",
     "www.orelyth.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "orevance.shop",
+    "www.orevance.shop"
    ]
   },
   {
@@ -187368,6 +188412,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "ottimaitaliaai.digital",
+    "www.ottimaitaliaai.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ottomanexportco.com",
     "www.ottomanexportco.com"
    ]
@@ -188106,6 +189158,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "oxvurilz-ai.org",
+    "www.oxvurilz-ai.org"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "oxybe.com"
    ]
   },
@@ -188823,16 +189883,20 @@
     "1172448-56034685-wz7tzgh9j-euhrjwpg.pages.dev",
     "5616917-elr6c846t6ox-669192781-h62kf3j-41doj4sxysn4.pages.dev",
     "acerwansasolution-digital.pages.dev",
+    "activanzasystem-digital.pages.dev",
     "adipexai-com.pages.dev",
+    "aeryon-luminaireengine-com.pages.dev",
     "ahnlabgpt-digital.pages.dev",
     "aiappv2-com.pages.dev",
     "aiinvestsolution-pro.pages.dev",
     "albioncredmere-digital.pages.dev",
     "albioncredmere-pro-sbs.pages.dev",
     "algo-trader-shop.pages.dev",
+    "algorixtrader-digital.pages.dev",
     "alkotasfintrix-online.pages.dev",
     "alpition-shop.pages.dev",
     "alverixonplatform-com.pages.dev",
+    "alzora-invyra-digital.pages.dev",
     "amplerendovance-digital.pages.dev",
     "antaresboostnex-platform-com.pages.dev",
     "apexcapital2u-digital.pages.dev",
@@ -188840,6 +189904,7 @@
     "argentobitfundix-digital.pages.dev",
     "ascesafundoria-pro.pages.dev",
     "astraaicapital-pro.pages.dev",
+    "astronetech-click.pages.dev",
     "ataturkmirasfonu-digital.pages.dev",
     "audaceinviora-click.pages.dev",
     "auriveofinanceapp-com.pages.dev",
@@ -188854,6 +189919,7 @@
     "axtrovienpro-engine-com.pages.dev",
     "ayalainvestmentsai-live.pages.dev",
     "aztecacapitaltech-com.pages.dev",
+    "azureinvestmarksoftware-digital.pages.dev",
     "basis-invion-site.pages.dev",
     "basisinvionapp-pro.pages.dev",
     "baybitdex-digital.pages.dev",
@@ -188899,6 +189965,7 @@
     "calora-trinex-system-com.pages.dev",
     "calveporta-shop.pages.dev",
     "canorivex-click.pages.dev",
+    "caresoftware-digital.pages.dev",
     "cedarassetgrove-pro.pages.dev",
     "ceyloninvest-pro.pages.dev",
     "chain300eurax-digital.pages.dev",
@@ -188925,6 +189992,7 @@
     "dashexelon-click.pages.dev",
     "dashkapidex-400-digital.pages.dev",
     "datarockvalnex-engine-com.pages.dev",
+    "dedikowintech-click.pages.dev",
     "depterowax-click.pages.dev",
     "devyxlov-digital.pages.dev",
     "digitalvermogenengine-com.pages.dev",
@@ -188950,6 +190018,7 @@
     "equilibrefinance-digital.pages.dev",
     "equilibriovaultix-soft-com.pages.dev",
     "equitmondsystem-shop.pages.dev",
+    "equlumplatform-digital.pages.dev",
     "essorinvexaro-shop.pages.dev",
     "essoropulex-digital.pages.dev",
     "esteiorendaveria-pro.pages.dev",
@@ -188980,6 +190049,7 @@
     "foudrerendivo-shop.pages.dev",
     "frame2uavapro-icu.pages.dev",
     "framelonoxcap-shop.pages.dev",
+    "frankdepositvaleapp-digital.pages.dev",
     "freneluxirissoft-digital.pages.dev",
     "fulgorfundoriatech-com.pages.dev",
     "fulgorluxentsolution-com.pages.dev",
@@ -188993,6 +190063,8 @@
     "galdsperinixar-shop.pages.dev",
     "galviorensoft-com.pages.dev",
     "gasprofit-digital.pages.dev",
+    "geldix-ai-digital.pages.dev",
+    "geldryvoximmediateblazent-xyz.pages.dev",
     "georgexio-pro.pages.dev",
     "glowixfundrail-digital.pages.dev",
     "glumoroysddc-84476958-tqclbtziz-dpqlekk.pages.dev",
@@ -189013,13 +190085,16 @@
     "guianovexis-pro.pages.dev",
     "halalinvestai-shop.pages.dev",
     "halaltradeaisystem-com.pages.dev",
+    "haltrovex-app-xyz.pages.dev",
     "halyrixai-digital.pages.dev",
     "hegyfoktokint-shop.pages.dev",
     "helderwinstode-click.pages.dev",
     "helmorixy-app-pro.pages.dev",
     "hidroelectrica-edgetech-com.pages.dev",
+    "himelsolution-shop.pages.dev",
     "hoj-investgard-site.pages.dev",
     "horizontacapitaltech-com.pages.dev",
+    "hoydedexnex-xyz.pages.dev",
     "hutchisongpt-shop.pages.dev",
     "hypnos-click.pages.dev",
     "iimmediateapp-shop.pages.dev",
@@ -189041,10 +190116,13 @@
     "jumiryxai-shop.pages.dev",
     "juvthorix-shop.pages.dev",
     "kapitewetech-com.pages.dev",
+    "kapwecs-pro.pages.dev",
     "kayafluxrow-sbs.pages.dev",
     "kdexcapx-digital.pages.dev",
     "kelddigitholmapp-com.pages.dev",
     "kitradingplatform-com.pages.dev",
+    "klartech-shop.pages.dev",
+    "kordowasoft-pro.pages.dev",
     "kspi-ai-platform-shop.pages.dev",
     "kylvarix-pro-com.pages.dev",
     "kyonaremiss-digital.pages.dev",
@@ -189057,6 +190135,7 @@
     "levantefondorio-digital.pages.dev",
     "leztruvintradingapp-digital.pages.dev",
     "lianesolvence-digital.pages.dev",
+    "liberascudorio-xyz.pages.dev",
     "librefondenis-digital.pages.dev",
     "linexuspro-pro.pages.dev",
     "lodecrestcapital-pro.pages.dev",
@@ -189064,6 +190143,7 @@
     "logiclexapro-piptech-com.pages.dev",
     "loxavariumpro-com.pages.dev",
     "lucvagyonvar-digital.pages.dev",
+    "lumiertech-shop.pages.dev",
     "lunaskarbtin-digital.pages.dev",
     "lunatrixeonix-pro.pages.dev",
     "lunviryoxan-shop.pages.dev",
@@ -189076,9 +190156,11 @@
     "mycw6-asb-614m-2dabo-02122026-aa.pages.dev",
     "najmoragpt-app-digital.pages.dev",
     "naxuventad-shop.pages.dev",
+    "negociantesystem-shop.pages.dev",
     "nelurivokema-click.pages.dev",
     "neobitargentix-digital.pages.dev",
     "neocapitalsystem-pro.pages.dev",
+    "net-actifvillepro-xyz.pages.dev",
     "neuraledgeaipro-com.pages.dev",
     "neuralforgesoftware-shop.pages.dev",
     "neuvemarkveresoft-com.pages.dev",
@@ -189109,7 +190191,9 @@
     "paydevlet-click.pages.dev",
     "payworthage-digital.pages.dev",
     "pemexinvierteplatform-shop.pages.dev",
+    "pewna-inwestotivpro-xyz.pages.dev",
     "phenextrading-digital.pages.dev",
+    "phynosoftware-digital.pages.dev",
     "piedraluzmonvex-xyz.pages.dev",
     "pixum-ai-software-digital.pages.dev",
     "plandeinversionpersonal-shop.pages.dev",
@@ -189138,6 +190222,7 @@
     "quantexsoftware-com.pages.dev",
     "quantgptv5-click.pages.dev",
     "quantia-ai-digital.pages.dev",
+    "quantum-matrix-click.pages.dev",
     "quantumxai-click.pages.dev",
     "quantyrex-veltron-app-com.pages.dev",
     "quasargames-pro.pages.dev",
@@ -189151,6 +190236,7 @@
     "redmontvaultex-system-cyou.pages.dev",
     "rendistero-pro.pages.dev",
     "rendkapitoor-digital.pages.dev",
+    "rentemond-xyz.pages.dev",
     "renvekstnor-digital.pages.dev",
     "replyxia-pro.pages.dev",
     "reservesafegrove-digital.pages.dev",
@@ -189178,6 +190264,7 @@
     "safetrizeedge-digital.pages.dev",
     "saldowka-click.pages.dev",
     "salikstock-xyz.pages.dev",
+    "santixai-click.pages.dev",
     "sarvenfundholmtech-com.pages.dev",
     "sattvacapital-digital.pages.dev",
     "sazavprofitnik-digital.pages.dev",
@@ -189195,9 +190282,11 @@
     "slideaxid600-digital.pages.dev",
     "snapherplexhub-soft-com.pages.dev",
     "snapherplexhub-soft-cyou.pages.dev",
+    "sobrepro-digital.pages.dev",
     "socletresorance-digital.pages.dev",
     "solidariteitwelvaart-digital.pages.dev",
     "solvexaccord-digital.pages.dev",
+    "sommetluxoriensystem-digital.pages.dev",
     "sopprgradeplatform-digital.pages.dev",
     "soretaplundexarsoft-com.pages.dev",
     "sovriapro-click.pages.dev",
@@ -189300,6 +190389,7 @@
     "valkorprime-click.pages.dev",
     "valofundoria-digital.pages.dev",
     "valoirinefrancetech-pro.pages.dev",
+    "valorixit-digital.pages.dev",
     "vantaggio-ai-platform-com.pages.dev",
     "varmmarkedvik-click.pages.dev",
     "varontavex-system-com.pages.dev",
@@ -189325,25 +190415,31 @@
     "vurdoxen-pro.pages.dev",
     "vylaziathx-digital.pages.dev",
     "vzletnextok-sbs.pages.dev",
+    "waerdisystem-click.pages.dev",
     "walutnik-digital.pages.dev",
     "waymarktrovespire-digital.pages.dev",
     "wealthargentplatform-com.pages.dev",
     "wealthicato-pro.pages.dev",
     "weavebalancex-click.pages.dev",
     "weitpfandmehrenz-digital.pages.dev",
+    "wesorplatform-digital.pages.dev",
     "www.1172448-56034685-wz7tzgh9j-euhrjwpg.pages.dev",
     "www.5616917-elr6c846t6ox-669192781-h62kf3j-41doj4sxysn4.pages.dev",
     "www.acerwansasolution-digital.pages.dev",
+    "www.activanzasystem-digital.pages.dev",
     "www.adipexai-com.pages.dev",
+    "www.aeryon-luminaireengine-com.pages.dev",
     "www.ahnlabgpt-digital.pages.dev",
     "www.aiappv2-com.pages.dev",
     "www.aiinvestsolution-pro.pages.dev",
     "www.albioncredmere-digital.pages.dev",
     "www.albioncredmere-pro-sbs.pages.dev",
     "www.algo-trader-shop.pages.dev",
+    "www.algorixtrader-digital.pages.dev",
     "www.alkotasfintrix-online.pages.dev",
     "www.alpition-shop.pages.dev",
     "www.alverixonplatform-com.pages.dev",
+    "www.alzora-invyra-digital.pages.dev",
     "www.amplerendovance-digital.pages.dev",
     "www.antaresboostnex-platform-com.pages.dev",
     "www.apexcapital2u-digital.pages.dev",
@@ -189351,6 +190447,7 @@
     "www.argentobitfundix-digital.pages.dev",
     "www.ascesafundoria-pro.pages.dev",
     "www.astraaicapital-pro.pages.dev",
+    "www.astronetech-click.pages.dev",
     "www.ataturkmirasfonu-digital.pages.dev",
     "www.audaceinviora-click.pages.dev",
     "www.auriveofinanceapp-com.pages.dev",
@@ -189365,6 +190462,7 @@
     "www.axtrovienpro-engine-com.pages.dev",
     "www.ayalainvestmentsai-live.pages.dev",
     "www.aztecacapitaltech-com.pages.dev",
+    "www.azureinvestmarksoftware-digital.pages.dev",
     "www.basis-invion-site.pages.dev",
     "www.basisinvionapp-pro.pages.dev",
     "www.baybitdex-digital.pages.dev",
@@ -189410,6 +190508,7 @@
     "www.calora-trinex-system-com.pages.dev",
     "www.calveporta-shop.pages.dev",
     "www.canorivex-click.pages.dev",
+    "www.caresoftware-digital.pages.dev",
     "www.cedarassetgrove-pro.pages.dev",
     "www.ceyloninvest-pro.pages.dev",
     "www.chain300eurax-digital.pages.dev",
@@ -189436,6 +190535,7 @@
     "www.dashexelon-click.pages.dev",
     "www.dashkapidex-400-digital.pages.dev",
     "www.datarockvalnex-engine-com.pages.dev",
+    "www.dedikowintech-click.pages.dev",
     "www.depterowax-click.pages.dev",
     "www.devyxlov-digital.pages.dev",
     "www.digitalvermogenengine-com.pages.dev",
@@ -189461,6 +190561,7 @@
     "www.equilibrefinance-digital.pages.dev",
     "www.equilibriovaultix-soft-com.pages.dev",
     "www.equitmondsystem-shop.pages.dev",
+    "www.equlumplatform-digital.pages.dev",
     "www.essorinvexaro-shop.pages.dev",
     "www.essoropulex-digital.pages.dev",
     "www.esteiorendaveria-pro.pages.dev",
@@ -189491,6 +190592,7 @@
     "www.foudrerendivo-shop.pages.dev",
     "www.frame2uavapro-icu.pages.dev",
     "www.framelonoxcap-shop.pages.dev",
+    "www.frankdepositvaleapp-digital.pages.dev",
     "www.freneluxirissoft-digital.pages.dev",
     "www.fulgorfundoriatech-com.pages.dev",
     "www.fulgorluxentsolution-com.pages.dev",
@@ -189504,6 +190606,8 @@
     "www.galdsperinixar-shop.pages.dev",
     "www.galviorensoft-com.pages.dev",
     "www.gasprofit-digital.pages.dev",
+    "www.geldix-ai-digital.pages.dev",
+    "www.geldryvoximmediateblazent-xyz.pages.dev",
     "www.georgexio-pro.pages.dev",
     "www.glowixfundrail-digital.pages.dev",
     "www.glumoroysddc-84476958-tqclbtziz-dpqlekk.pages.dev",
@@ -189524,13 +190628,16 @@
     "www.guianovexis-pro.pages.dev",
     "www.halalinvestai-shop.pages.dev",
     "www.halaltradeaisystem-com.pages.dev",
+    "www.haltrovex-app-xyz.pages.dev",
     "www.halyrixai-digital.pages.dev",
     "www.hegyfoktokint-shop.pages.dev",
     "www.helderwinstode-click.pages.dev",
     "www.helmorixy-app-pro.pages.dev",
     "www.hidroelectrica-edgetech-com.pages.dev",
+    "www.himelsolution-shop.pages.dev",
     "www.hoj-investgard-site.pages.dev",
     "www.horizontacapitaltech-com.pages.dev",
+    "www.hoydedexnex-xyz.pages.dev",
     "www.hutchisongpt-shop.pages.dev",
     "www.hypnos-click.pages.dev",
     "www.iimmediateapp-shop.pages.dev",
@@ -189552,10 +190659,13 @@
     "www.jumiryxai-shop.pages.dev",
     "www.juvthorix-shop.pages.dev",
     "www.kapitewetech-com.pages.dev",
+    "www.kapwecs-pro.pages.dev",
     "www.kayafluxrow-sbs.pages.dev",
     "www.kdexcapx-digital.pages.dev",
     "www.kelddigitholmapp-com.pages.dev",
     "www.kitradingplatform-com.pages.dev",
+    "www.klartech-shop.pages.dev",
+    "www.kordowasoft-pro.pages.dev",
     "www.kspi-ai-platform-shop.pages.dev",
     "www.kylvarix-pro-com.pages.dev",
     "www.kyonaremiss-digital.pages.dev",
@@ -189568,6 +190678,7 @@
     "www.levantefondorio-digital.pages.dev",
     "www.leztruvintradingapp-digital.pages.dev",
     "www.lianesolvence-digital.pages.dev",
+    "www.liberascudorio-xyz.pages.dev",
     "www.librefondenis-digital.pages.dev",
     "www.linexuspro-pro.pages.dev",
     "www.lodecrestcapital-pro.pages.dev",
@@ -189575,6 +190686,7 @@
     "www.logiclexapro-piptech-com.pages.dev",
     "www.loxavariumpro-com.pages.dev",
     "www.lucvagyonvar-digital.pages.dev",
+    "www.lumiertech-shop.pages.dev",
     "www.lunaskarbtin-digital.pages.dev",
     "www.lunatrixeonix-pro.pages.dev",
     "www.lunviryoxan-shop.pages.dev",
@@ -189587,9 +190699,11 @@
     "www.mycw6-asb-614m-2dabo-02122026-aa.pages.dev",
     "www.najmoragpt-app-digital.pages.dev",
     "www.naxuventad-shop.pages.dev",
+    "www.negociantesystem-shop.pages.dev",
     "www.nelurivokema-click.pages.dev",
     "www.neobitargentix-digital.pages.dev",
     "www.neocapitalsystem-pro.pages.dev",
+    "www.net-actifvillepro-xyz.pages.dev",
     "www.neuraledgeaipro-com.pages.dev",
     "www.neuralforgesoftware-shop.pages.dev",
     "www.neuvemarkveresoft-com.pages.dev",
@@ -189620,7 +190734,9 @@
     "www.paydevlet-click.pages.dev",
     "www.payworthage-digital.pages.dev",
     "www.pemexinvierteplatform-shop.pages.dev",
+    "www.pewna-inwestotivpro-xyz.pages.dev",
     "www.phenextrading-digital.pages.dev",
+    "www.phynosoftware-digital.pages.dev",
     "www.piedraluzmonvex-xyz.pages.dev",
     "www.pixum-ai-software-digital.pages.dev",
     "www.plandeinversionpersonal-shop.pages.dev",
@@ -189649,6 +190765,7 @@
     "www.quantexsoftware-com.pages.dev",
     "www.quantgptv5-click.pages.dev",
     "www.quantia-ai-digital.pages.dev",
+    "www.quantum-matrix-click.pages.dev",
     "www.quantumxai-click.pages.dev",
     "www.quantyrex-veltron-app-com.pages.dev",
     "www.quasargames-pro.pages.dev",
@@ -189662,6 +190779,7 @@
     "www.redmontvaultex-system-cyou.pages.dev",
     "www.rendistero-pro.pages.dev",
     "www.rendkapitoor-digital.pages.dev",
+    "www.rentemond-xyz.pages.dev",
     "www.renvekstnor-digital.pages.dev",
     "www.replyxia-pro.pages.dev",
     "www.reservesafegrove-digital.pages.dev",
@@ -189689,6 +190807,7 @@
     "www.safetrizeedge-digital.pages.dev",
     "www.saldowka-click.pages.dev",
     "www.salikstock-xyz.pages.dev",
+    "www.santixai-click.pages.dev",
     "www.sarvenfundholmtech-com.pages.dev",
     "www.sattvacapital-digital.pages.dev",
     "www.sazavprofitnik-digital.pages.dev",
@@ -189706,9 +190825,11 @@
     "www.slideaxid600-digital.pages.dev",
     "www.snapherplexhub-soft-com.pages.dev",
     "www.snapherplexhub-soft-cyou.pages.dev",
+    "www.sobrepro-digital.pages.dev",
     "www.socletresorance-digital.pages.dev",
     "www.solidariteitwelvaart-digital.pages.dev",
     "www.solvexaccord-digital.pages.dev",
+    "www.sommetluxoriensystem-digital.pages.dev",
     "www.sopprgradeplatform-digital.pages.dev",
     "www.soretaplundexarsoft-com.pages.dev",
     "www.sovriapro-click.pages.dev",
@@ -189811,6 +190932,7 @@
     "www.valkorprime-click.pages.dev",
     "www.valofundoria-digital.pages.dev",
     "www.valoirinefrancetech-pro.pages.dev",
+    "www.valorixit-digital.pages.dev",
     "www.vantaggio-ai-platform-com.pages.dev",
     "www.varmmarkedvik-click.pages.dev",
     "www.varontavex-system-com.pages.dev",
@@ -189836,12 +190958,14 @@
     "www.vurdoxen-pro.pages.dev",
     "www.vylaziathx-digital.pages.dev",
     "www.vzletnextok-sbs.pages.dev",
+    "www.waerdisystem-click.pages.dev",
     "www.walutnik-digital.pages.dev",
     "www.waymarktrovespire-digital.pages.dev",
     "www.wealthargentplatform-com.pages.dev",
     "www.wealthicato-pro.pages.dev",
     "www.weavebalancex-click.pages.dev",
     "www.weitpfandmehrenz-digital.pages.dev",
+    "www.wesorplatform-digital.pages.dev",
     "www.xalaflixsolution-pro.pages.dev",
     "www.xapotrade-shop.pages.dev",
     "www.xavonixtrader1-4soft-com.pages.dev",
@@ -189858,6 +190982,7 @@
     "www.zertoxedge-digital.pages.dev",
     "www.zervulkait-digital.pages.dev",
     "www.zirbankasiai-click.pages.dev",
+    "www.zisksoftware-digital.pages.dev",
     "www.ziskvalturasoftware-com.pages.dev",
     "www.zo8rk16czno8jivr5i.pages.dev",
     "www.zorevantagpt-click.pages.dev",
@@ -189883,6 +191008,7 @@
     "zertoxedge-digital.pages.dev",
     "zervulkait-digital.pages.dev",
     "zirbankasiai-click.pages.dev",
+    "zisksoftware-digital.pages.dev",
     "ziskvalturasoftware-com.pages.dev",
     "zo8rk16czno8jivr5i.pages.dev",
     "zorevantagpt-click.pages.dev",
@@ -189989,14 +191115,6 @@
    "process": "any",
    "remote-domains": [
     "www.pagibigfundservicers.com"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
-    "paginalume.com",
-    "www.paginalume.com"
    ]
   },
   {
@@ -191510,6 +192628,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "patioschair.shop",
+    "www.patioschair.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pato.pl",
     "www.pato.pl"
    ]
@@ -192350,6 +193476,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pebblefghstand.shop",
+    "www.pebblefghstand.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pebblehperch.shop",
     "www.pebblehperch.shop"
    ]
@@ -192639,6 +193773,14 @@
    "remote-domains": [
     "pelnorast.uk",
     "www.pelnorast.uk"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "peluxivopiniones.pro",
+    "www.peluxivopiniones.pro"
    ]
   },
   {
@@ -195383,6 +196525,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pilejeagiqe.autos",
+    "www.pilejeagiqe.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pilicaglos.top",
     "www.pilicaglos.top"
    ]
@@ -195706,6 +196856,14 @@
    "remote-domains": [
     "pineendtahtble.shop",
     "www.pineendtahtble.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "pinenfook.shop",
+    "www.pinenfook.shop"
    ]
   },
   {
@@ -196301,6 +197459,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pizzoautod.casa",
+    "www.pizzoautod.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pjlskabitradexengine.pro",
     "www.pjlskabitradexengine.pro"
    ]
@@ -196364,6 +197530,14 @@
    "remote-domains": [
     "pl-019765.cfd",
     "www.pl-019765.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "pl-0939833.icu",
+    "www.pl-0939833.icu"
    ]
   },
   {
@@ -199982,6 +201156,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pointegaranialplateforme.digital",
+    "www.pointegaranialplateforme.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pointerpointer.fr"
    ]
   },
@@ -200339,6 +201521,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "polifmoca.casa",
+    "www.polifmoca.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "poliglu.com",
     "www.poliglu.com"
    ]
@@ -200497,6 +201687,16 @@
    "remote-domains": [
     "polskagrupaporcelanowa.shop",
     "www.polskagrupaporcelanowa.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "disney.polskapremium.com",
+    "polskapremium.com",
+    "www.disney.polskapremium.com",
+    "www.polskapremium.com"
    ]
   },
   {
@@ -205827,6 +207027,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "proodoscorevera.com",
+    "www.proodoscorevera.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "prooffactor.com",
     "api.prooffactor.com"
    ]
@@ -206716,6 +207924,16 @@
    "process": "any",
    "remote-domains": [
     "analytics.prx.org"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "disney.przedluzeniesubskrypcji.com",
+    "przedluzeniesubskrypcji.com",
+    "www.disney.przedluzeniesubskrypcji.com",
+    "www.przedluzeniesubskrypcji.com"
    ]
   },
   {
@@ -209222,6 +210440,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "qesyqiafeja.autos",
+    "www.qesyqiafeja.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "qfdn3gyfbs.com"
    ]
   },
@@ -210818,6 +212044,14 @@
    "remote-domains": [
     "quantumaitechnology.pro",
     "www.quantumaitechnology.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "quantumautotrading.com",
+    "www.quantumautotrading.com"
    ]
   },
   {
@@ -213641,6 +214875,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "rattlrigal.casa",
+    "www.rattlrigal.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ratuwo.top",
     "www.ratuwo.top"
    ]
@@ -215589,6 +216831,14 @@
    "remote-domains": [
     "statistics.reedbusiness.nl",
     "adcontent.reedbusiness.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "reedcodrrner.shop",
+    "www.reedcodrrner.shop"
    ]
   },
   {
@@ -219248,6 +220498,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "rielepachy.casa",
+    "www.rielepachy.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "rifec.co"
    ]
   },
@@ -220046,6 +221304,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "ristrgnaoku.casa",
+    "www.ristrgnaoku.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ristuprepa.casa",
     "www.ristuprepa.casa"
    ]
@@ -220110,14 +221376,6 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
-    "ritmosegnale.com",
-    "www.ritmosegnale.com"
-   ]
-  },
-  {
-   "action": "allow",
-   "process": "any",
-   "remote-domains": [
     "rituaimmis.casa",
     "www.rituaimmis.casa"
    ]
@@ -220159,6 +221417,14 @@
    "remote-domains": [
     "rivadrivenza.pro",
     "www.rivadrivenza.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "rivafthna.shop",
+    "www.rivafthna.shop"
    ]
   },
   {
@@ -220239,6 +221505,14 @@
    "remote-domains": [
     "rivencairos-uk.com",
     "www.rivencairos-uk.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "rivenigrom.casa",
+    "www.rivenigrom.casa"
    ]
   },
   {
@@ -223306,6 +224580,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "ryriqiajyhe.autos",
+    "www.ryriqiajyhe.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "ryselunda.com",
     "www.ryselunda.com"
    ]
@@ -225514,8 +226796,24 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "sbancvalor.casa",
+    "www.sbancvalor.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "sbaranegli.casa",
     "www.sbaranegli.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "sbardcanto.casa",
+    "www.sbardcanto.casa"
    ]
   },
   {
@@ -226076,6 +227374,14 @@
    "remote-domains": [
     "schwarzapexapp.com",
     "www.schwarzapexapp.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "sciabmando.casa",
+    "www.sciabmando.casa"
    ]
   },
   {
@@ -229072,7 +230378,9 @@
    "process": "any",
    "remote-domains": [
     "cvcandy.serv00.net",
-    "www.cvcandy.serv00.net"
+    "martinqian.serv00.net",
+    "www.cvcandy.serv00.net",
+    "www.martinqian.serv00.net"
    ]
   },
   {
@@ -229971,6 +231279,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "sfrecastro.casa",
+    "www.sfrecastro.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "sfreninfer.casa",
     "www.sfreninfer.casa"
    ]
@@ -230071,6 +231387,14 @@
    "process": "any",
    "remote-domains": [
     "track.msadcenter.sgq.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "sgranbozzo.casa",
+    "www.sgranbozzo.casa"
    ]
   },
   {
@@ -235512,6 +236836,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "smartrent-ai.com",
+    "www.smartrent-ai.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "smartstats.com"
    ]
   },
@@ -239297,6 +240629,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "sperosupra.casa",
+    "www.sperosupra.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "sperrybuty.com",
     "www.sperrybuty.com"
    ]
@@ -239377,6 +240717,14 @@
    "remote-domains": [
     "spiegassop.casa",
     "www.spiegassop.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "spiegcatto.casa",
+    "www.spiegcatto.casa"
    ]
   },
   {
@@ -242378,7 +243726,9 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "steadfastinvestment.net",
     "steadfastinvestment.pro",
+    "www.steadfastinvestment.net",
     "www.steadfastinvestment.pro"
    ]
   },
@@ -242795,7 +244145,9 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "sterlingcapitalhp.net",
     "sterlingcapitalhp.shop",
+    "www.sterlingcapitalhp.net",
     "www.sterlingcapitalhp.shop"
    ]
   },
@@ -243041,6 +244393,14 @@
    "remote-domains": [
     "stiraunine.casa",
     "www.stiraunine.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "stirpterre.casa",
+    "www.stirpterre.casa"
    ]
   },
   {
@@ -243949,6 +245309,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "strefajeansuspl-bd.com",
+    "www.strefajeansuspl-bd.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "strefamlodych.pl",
     "www.strefamlodych.pl"
    ]
@@ -244042,7 +245410,9 @@
    "process": "any",
    "remote-domains": [
     "stroomdeelwaardom.click",
-    "www.stroomdeelwaardom.click"
+    "stroomdeelwaardom.org",
+    "www.stroomdeelwaardom.click",
+    "www.stroomdeelwaardom.org"
    ]
   },
   {
@@ -244566,6 +245936,14 @@
    "process": "any",
    "remote-domains": [
     "suhunsoo.uk"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "suhygoyjibi.autos",
+    "www.suhygoyjibi.autos"
    ]
   },
   {
@@ -245757,6 +247135,14 @@
    "remote-domains": [
     "svagausola.casa",
     "www.svagausola.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "svanswild.com",
+    "www.svanswild.com"
    ]
   },
   {
@@ -246991,6 +248377,18 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "olx.sylwester-2026-89953.sbs",
+    "sylwester-2026-89953.sbs",
+    "vinted.sylwester-2026-89953.sbs",
+    "www.olx.sylwester-2026-89953.sbs",
+    "www.sylwester-2026-89953.sbs",
+    "www.vinted.sylwester-2026-89953.sbs"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "om.symantec.com"
    ]
   },
@@ -248156,6 +249554,14 @@
    "process": "any",
    "remote-domains": [
     "taicheetee.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "castorama-polska-ankieta.taiff.com",
+    "www.castorama-polska-ankieta.taiff.com"
    ]
   },
   {
@@ -249951,6 +251357,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "teddirimpi.casa",
+    "www.teddirimpi.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "teddygirls.cc",
     "www.teddygirls.cc"
    ]
@@ -250104,6 +251518,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "telealproi.love",
+    "www.telealproi.love"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "teleaproxx.beer",
     "teleaproxx.click",
     "www.teleaproxx.beer",
@@ -250221,6 +251643,14 @@
    "remote-domains": [
     "teleestlro.yoga",
     "www.teleestlro.yoga"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "teleetxgol.biz",
+    "www.teleetxgol.biz"
    ]
   },
   {
@@ -251469,6 +252899,14 @@
    "remote-domains": [
     "testony.com",
     "www.testony.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "testportai.pl",
+    "www.testportai.pl"
    ]
   },
   {
@@ -254037,8 +255475,10 @@
    "process": "any",
    "remote-domains": [
     "thriftivery-ai.net",
+    "thriftivery-ai.org",
     "thriftivery-ai.pro",
     "www.thriftivery-ai.net",
+    "www.thriftivery-ai.org",
     "www.thriftivery-ai.pro"
    ]
   },
@@ -255151,6 +256591,14 @@
    "remote-domains": [
     "tinyperch.shop",
     "www.tinyperch.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "tinypyydazu.autos",
+    "www.tinypyydazu.autos"
    ]
   },
   {
@@ -261927,6 +263375,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly0-ut34.cfd",
+    "www.truly0-ut34.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly0-ut61.cfd",
     "www.truly0-ut61.cfd"
    ]
@@ -261969,6 +263425,14 @@
    "remote-domains": [
     "truly1-aliquid61.cfd",
     "www.truly1-aliquid61.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly1-architecto43.cfd",
+    "www.truly1-architecto43.cfd"
    ]
   },
   {
@@ -262097,6 +263561,14 @@
    "remote-domains": [
     "truly1-dolorum28.cfd",
     "www.truly1-dolorum28.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly1-dolorum31.cfd",
+    "www.truly1-dolorum31.cfd"
    ]
   },
   {
@@ -262495,6 +263967,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly1-repellendus8.cfd",
+    "www.truly1-repellendus8.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly1-rerum88.cfd",
     "www.truly1-rerum88.cfd"
    ]
@@ -262791,6 +264271,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly2-dolor79.cfd",
+    "www.truly2-dolor79.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly2-dolor92.cfd",
     "www.truly2-dolor92.cfd"
    ]
@@ -263033,6 +264521,14 @@
    "remote-domains": [
     "truly2-nesciunt80.cfd",
     "www.truly2-nesciunt80.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly2-nisi3.cfd",
+    "www.truly2-nisi3.cfd"
    ]
   },
   {
@@ -263305,6 +264801,14 @@
    "remote-domains": [
     "truly3-aliquam55.cfd",
     "www.truly3-aliquam55.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly3-amet6.cfd",
+    "www.truly3-amet6.cfd"
    ]
   },
   {
@@ -263919,6 +265423,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly4-eaque13.cfd",
+    "www.truly4-eaque13.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly4-eaque45.cfd",
     "www.truly4-eaque45.cfd"
    ]
@@ -264359,6 +265871,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly5-accusamus37.cfd",
+    "www.truly5-accusamus37.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly5-adipisci99.cfd",
     "www.truly5-adipisci99.cfd"
    ]
@@ -264401,6 +265921,14 @@
    "remote-domains": [
     "truly5-at44.cfd",
     "www.truly5-at44.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly5-commodi66.cfd",
+    "www.truly5-commodi66.cfd"
    ]
   },
   {
@@ -264695,6 +266223,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly5-iure72.cfd",
+    "www.truly5-iure72.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly5-laborum72.cfd",
     "www.truly5-laborum72.cfd"
    ]
@@ -264791,6 +266327,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly5-provident30.cfd",
+    "www.truly5-provident30.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly5-quae57.cfd",
     "www.truly5-quae57.cfd"
    ]
@@ -264801,6 +266345,14 @@
    "remote-domains": [
     "truly5-quaerat53.cfd",
     "www.truly5-quaerat53.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly5-qui35.cfd",
+    "www.truly5-qui35.cfd"
    ]
   },
   {
@@ -265023,8 +266575,40 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly6-amet29.cfd",
+    "www.truly6-amet29.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly6-aperiam31.cfd",
+    "www.truly6-aperiam31.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly6-asperiores66.cfd",
     "www.truly6-asperiores66.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly6-aut11.cfd",
+    "www.truly6-aut11.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly6-aut16.cfd",
+    "www.truly6-aut16.cfd"
    ]
   },
   {
@@ -265775,8 +267359,24 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "truly7-dolorem1.cfd",
+    "www.truly7-dolorem1.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "truly7-doloribus18.cfd",
     "www.truly7-doloribus18.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly7-eligendi64.cfd",
+    "www.truly7-eligendi64.cfd"
    ]
   },
   {
@@ -265833,6 +267433,14 @@
    "remote-domains": [
     "truly7-eveniet87.cfd",
     "www.truly7-eveniet87.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly7-eveniet90.cfd",
+    "www.truly7-eveniet90.cfd"
    ]
   },
   {
@@ -265921,6 +267529,14 @@
    "remote-domains": [
     "truly7-libero73.cfd",
     "www.truly7-libero73.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly7-maxime48.cfd",
+    "www.truly7-maxime48.cfd"
    ]
   },
   {
@@ -266073,6 +267689,14 @@
    "remote-domains": [
     "truly7-quia46.cfd",
     "www.truly7-quia46.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly7-quia57.cfd",
+    "www.truly7-quia57.cfd"
    ]
   },
   {
@@ -266281,6 +267905,14 @@
    "remote-domains": [
     "truly8-adipisci15.cfd",
     "www.truly8-adipisci15.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly8-amet52.cfd",
+    "www.truly8-amet52.cfd"
    ]
   },
   {
@@ -266513,6 +268145,14 @@
    "remote-domains": [
     "truly8-expedita47.cfd",
     "www.truly8-expedita47.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly8-hic62.cfd",
+    "www.truly8-hic62.cfd"
    ]
   },
   {
@@ -266825,6 +268465,14 @@
    "remote-domains": [
     "truly8-ut17.cfd",
     "www.truly8-ut17.cfd"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "truly8-ut23.cfd",
+    "www.truly8-ut23.cfd"
    ]
   },
   {
@@ -267728,6 +269376,14 @@
    "process": "any",
    "remote-domains": [
     "trw12.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "trwaly-dzialunek.com",
+    "www.trwaly-dzialunek.com"
    ]
   },
   {
@@ -269410,6 +271066,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "tymopoland.com",
+    "www.tymopoland.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "de.tynt.com",
     "p1.tcr21.tynt.com",
     "cdn.tynt.com",
@@ -269471,6 +271135,14 @@
    "process": "any",
    "remote-domains": [
     "tyyvps.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "tyzaboecapu.autos",
+    "www.tyzaboecapu.autos"
    ]
   },
   {
@@ -270069,6 +271741,14 @@
    "remote-domains": [
     "uggwyprzedaz.pl",
     "www.uggwyprzedaz.pl"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ugi88yvbwnw.cfd",
+    "www.ugi88yvbwnw.cfd"
    ]
   },
   {
@@ -274904,6 +276584,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "valurari-lumevik.com",
+    "www.valurari-lumevik.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "valutimone.pro",
     "valutimone.tech",
     "www.valutimone.pro",
@@ -275313,6 +277001,14 @@
    "remote-domains": [
     "vantruvia-ia.com",
     "www.vantruvia-ia.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "vanuzeutehi.autos",
+    "www.vanuzeutehi.autos"
    ]
   },
   {
@@ -276485,6 +278181,14 @@
    "remote-domains": [
     "velmyrix-qorinel.net",
     "www.velmyrix-qorinel.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "velmyrixqorinel.pro",
+    "www.velmyrixqorinel.pro"
    ]
   },
   {
@@ -280790,6 +282494,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "vivofondatura.shop",
+    "www.vivofondatura.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "vivofoot-online.top",
     "www.vivofoot-online.top"
    ]
@@ -282499,6 +284211,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "vrijfondostead.shop",
+    "www.vrijfondostead.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "vrijinverhof.digital",
     "www.vrijinverhof.digital"
    ]
@@ -282548,6 +284268,14 @@
    "remote-domains": [
     "vrolkamved-ai-ro.com",
     "www.vrolkamved-ai-ro.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "vrolkamvedai.click",
+    "www.vrolkamvedai.click"
    ]
   },
   {
@@ -285188,8 +286916,10 @@
    "process": "any",
    "remote-domains": [
     "wealthanceai.cfd",
+    "wealthanceai.org",
     "wealthanceai.shop",
     "www.wealthanceai.cfd",
+    "www.wealthanceai.org",
     "www.wealthanceai.shop"
    ]
   },
@@ -287425,6 +289155,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "whitecross-ai.com",
+    "www.whitecross-ai.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "whiteenamel.fr"
    ]
   },
@@ -289363,11 +291101,13 @@
     "bitter-rain-05f4.tessgregory762133gwtzn87i-58c.workers.dev",
     "bitter-wildflower-066f.fedoracody758812gwkyzelh.workers.dev",
     "bold-scene-4907.athenasandy3349wr3-ac3.workers.dev",
+    "broad-tooth-4b08.nellbeane762907gw5c3ibf-3f5.workers.dev",
     "business.blueverify.workers.dev",
     "calibration-alignment-6902.63807563.workers.dev",
     "calm-rice-e32f.livvieparrish754210gw2hv7k6-44d.workers.dev",
     "clarification-concepts-159f.s2542-2aa.workers.dev",
     "correction-utilities-0b5a.s2497.workers.dev",
+    "curly-rain-3cbd.eustaciawebb741282gwz3alzg.workers.dev",
     "damp-glade-5b9a.campbellgrant-janet1.workers.dev",
     "deliberation-reasoning-0f66.s3416.workers.dev",
     "divine-boat-6a63.nellbeane762907gw5c3ibf-3f5.workers.dev",
@@ -289440,6 +291180,7 @@
     "quiet-base-3215.bennettchaset10.workers.dev",
     "rapid-hill-6721.doralynbeavers758453gwcvcysb-89f.workers.dev",
     "raspy-frost-a79a.william-powellpage-aa2.workers.dev",
+    "red-firefly-6531.nellbeane762907gw5c3ibf-3f5.workers.dev",
     "red-term-7975.doralynnheathbafzo-dd6.workers.dev",
     "restless-wave-3e39.felicityarchibald3012hj2.workers.dev",
     "revalidate-credentials-a2d6.s3344.workers.dev",
@@ -289484,11 +291225,13 @@
     "www.bitter-rain-05f4.tessgregory762133gwtzn87i-58c.workers.dev",
     "www.bitter-wildflower-066f.fedoracody758812gwkyzelh.workers.dev",
     "www.bold-scene-4907.athenasandy3349wr3-ac3.workers.dev",
+    "www.broad-tooth-4b08.nellbeane762907gw5c3ibf-3f5.workers.dev",
     "www.business.blueverify.workers.dev",
     "www.calibration-alignment-6902.63807563.workers.dev",
     "www.calm-rice-e32f.livvieparrish754210gw2hv7k6-44d.workers.dev",
     "www.clarification-concepts-159f.s2542-2aa.workers.dev",
     "www.correction-utilities-0b5a.s2497.workers.dev",
+    "www.curly-rain-3cbd.eustaciawebb741282gwz3alzg.workers.dev",
     "www.damp-glade-5b9a.campbellgrant-janet1.workers.dev",
     "www.deliberation-reasoning-0f66.s3416.workers.dev",
     "www.divine-boat-6a63.nellbeane762907gw5c3ibf-3f5.workers.dev",
@@ -289561,6 +291304,7 @@
     "www.quiet-base-3215.bennettchaset10.workers.dev",
     "www.rapid-hill-6721.doralynbeavers758453gwcvcysb-89f.workers.dev",
     "www.raspy-frost-a79a.william-powellpage-aa2.workers.dev",
+    "www.red-firefly-6531.nellbeane762907gw5c3ibf-3f5.workers.dev",
     "www.red-term-7975.doralynnheathbafzo-dd6.workers.dev",
     "www.restless-wave-3e39.felicityarchibald3012hj2.workers.dev",
     "www.revalidate-credentials-a2d6.s3344.workers.dev",
@@ -289647,9 +291391,7 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
-    "sebastian.world-displus4k-hdr.cfd",
     "world-displus4k-hdr.cfd",
-    "www.sebastian.world-displus4k-hdr.cfd",
     "www.world-displus4k-hdr.cfd"
    ]
   },
@@ -290875,6 +292617,13 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www-waktualizacja-enline.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www-x-videos.com"
    ]
   },
@@ -291709,6 +293458,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www.xarqelzuvino.site",
+    "xarqelzuvino.site"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www.xarylo.shop",
     "xarylo.shop"
    ]
@@ -292058,6 +293815,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www.xenograppa.casa",
+    "xenograppa.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www.xenqoria-ai.net",
     "xenqoria-ai.net"
    ]
@@ -292258,6 +294023,14 @@
    "remote-domains": [
     "www.xinvestmarketsoftware.digital",
     "xinvestmarketsoftware.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.xisitaahexy.autos",
+    "xisitaahexy.autos"
    ]
   },
   {
@@ -292878,6 +294651,14 @@
    "remote-domains": [
     "www.xrunpelyxsystem.digital",
     "xrunpelyxsystem.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "ol1x-hlp.xs5fbt.icu",
+    "www.ol1x-hlp.xs5fbt.icu"
    ]
   },
   {
@@ -297868,6 +299649,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www.zentrixopiniones.pro",
+    "zentrixopiniones.pro"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www.zentrixresena.com",
     "www.zentrixresena.pro",
     "zentrixresena.com",
@@ -298834,6 +300623,14 @@
    "remote-domains": [
     "zipitfast.com",
     "www.zipitfast.com"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zipojuylivi.autos",
+    "zipojuylivi.autos"
    ]
   },
   {
@@ -300121,6 +301918,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www.zuguzuowici.autos",
+    "zuguzuowici.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "track.msadcenter.zul.com"
    ]
   },
@@ -300130,6 +301935,14 @@
    "remote-domains": [
     "www.zullacapital.digital",
     "zullacapital.digital"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zulqero.shop",
+    "zulqero.shop"
    ]
   },
   {
@@ -300240,6 +302053,14 @@
    "remote-domains": [
     "www.zuverink.net",
     "zuverink.net"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zuvinaawepu.autos",
+    "zuvinaawepu.autos"
    ]
   },
   {
@@ -300404,8 +302225,32 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "www.zydopuycexi.autos",
+    "zydopuycexi.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zygiqyowire.autos",
+    "zygiqyowire.autos"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "www.zygosdisfo.casa",
     "zygosdisfo.casa"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zygozienexe.autos",
+    "zygozienexe.autos"
    ]
   },
   {
@@ -300470,6 +302315,14 @@
    "remote-domains": [
     "www.zyreano.shop",
     "zyreano.shop"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
+    "www.zyrenmintpro.com",
+    "zyrenmintpro.com"
    ]
   },
   {

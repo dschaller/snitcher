@@ -3887,6 +3887,14 @@
    "action": "allow",
    "process": "any",
    "remote-domains": [
+    "pl-oferta9230633.icu",
+    "www.pl-oferta9230633.icu"
+   ]
+  },
+  {
+   "action": "allow",
+   "process": "any",
+   "remote-domains": [
     "pl-oferta98186035.icu",
     "www.pl-oferta98186035.icu"
    ]
